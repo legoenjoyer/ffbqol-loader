@@ -4,6 +4,8 @@ This is the source code of `version.dll` from my mod [Far Far Better QOL](https:
 
 Only the loader is here. The rest of the mod is Lua, and you can already read all of it in the download.
 
+**[Download the loader](https://github.com/legoenjoyer/ffbqol-loader/releases/latest)** if you only want this file. It doesn't do anything without the mod, and if you have the mod, you already have it.
+
 This is fan-made. I'm not part of the game's dev team, and there are no game files in here.
 
 ## What it does
