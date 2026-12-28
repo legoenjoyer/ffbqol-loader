@@ -6,9 +6,6 @@ Only the loader is here. The rest of the mod is Lua, and you can already read al
 
 This is fan-made. I'm not part of the game's dev team, and there are no game files in here.
 
-## Why is this public?
-Some virus scanners don't like DLLs that load this way, and people want to know what they're installing. That's fair, so here's the code. You can check it yourself.
-
 ## What it does
 Far Far West can't run Lua mods by itself. This file makes it work.
 
